@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="764" viewBox="0 0 1230 764" role="img">
+  <title>环泉市集</title>
+  <desc>North up. Numbered stops and first positive test path. Heights in metres. Overlapping floors may obscure one another.</desc>
+  <defs>
+    <pattern id="steps" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0h6" stroke="#725f47" stroke-width="2"/></pattern>
+    <pattern id="across" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0v6" stroke="#725f47" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="#fbf6e9" d="M0 0h1230v764H0z"/>
+  <path fill="#132e38" d="M888 0h342v764H888z"/>
+  <g font-family="system-ui,'PingFang SC',sans-serif">
+  <text x="39" y="47" font-size="26" font-weight="700" fill="#163940">环泉市集</text>
+  <g fill="#1a4047" text-anchor="middle"><text x="841" y="30" font-size="14" font-weight="700">N</text><path d="M841 36l-7 25 7-6 7 6z"/></g>
+  <text x="920" y="44" font-size="16" fill="#bcded0" letter-spacing="2">STOPS</text>
+  <text x="1196" y="44" text-anchor="end" font-size="15" fill="#bcded0">Y / m</text>
+<g><title>南驼道 · 0m</title>
+<rect x="359.57" y="610.07" width="172.86" height="86.43" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>泉市 · 0m</title>
+<rect x="71.48" y="379.6" width="749.05" height="230.48" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>西岸土路 · 0m</title>
+<rect x="71.48" y="105.9" width="172.86" height="273.69" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>东岸货道 · 0m</title>
+<rect x="647.67" y="105.9" width="172.86" height="273.69" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>阶前 · 0m</title>
+<rect x="584.29" y="357.99" width="63.38" height="21.61" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>背水巷 · 0m</title>
+<rect x="307.71" y="293.17" width="276.57" height="86.43" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>西石隙 · 0m</title>
+<rect x="307.71" y="249.95" width="14.4" height="43.21" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>东石隙 · 0m</title>
+<rect x="569.88" y="249.95" width="14.4" height="43.21" fill="#ead3ad" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>泉眼 · 0.07m</title>
+<polygon points="319.24,359.43 358.13,336.38 404.95,332.06 431.6,315.49 484.89,316.5 525.95,331.34 537.47,350.79 574.2,368.79 583.57,400.48 575.64,430.73 558.36,442.98 550.43,466.74 509.38,478.99 477.69,496.99 425.11,487.63 376.14,491.95 348.77,473.51 346.32,457.24 313.48,441.54 300.51,409.85 308.43,380.17" fill="#6dbac4" stroke="#367e88" stroke-width="1.4"/>
+</g>
+<g><title>晒毯矮架 · 0.68m</title>
+<rect x="638.3" y="514.28" width="128.2" height="30.83" fill="#ba8d70" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>西水井 · 0.95m</title>
+<rect x="278.54" y="535.89" width="36.73" height="31.69" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>彩陶摊 · 1.15m</title>
+<rect x="606.97" y="400.12" width="33.85" height="46.82" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>粮车 · 1.18m</title>
+<rect x="600.85" y="554.25" width="28.81" height="41.05" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>西引坡 · 3.4m</title>
+<rect x="244.33" y="249.95" width="63.38" height="129.64" fill="#ebc299" stroke="#9d927c" stroke-width="1"/>
+<rect x="244.33" y="249.95" width="63.38" height="129.64" fill="url(#steps)" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>东青金阶 · 3.4m</title>
+<rect x="584.29" y="249.95" width="63.38" height="108.04" fill="#ebc299" stroke="#9d927c" stroke-width="1"/>
+<rect x="584.29" y="249.95" width="63.38" height="108.04" fill="url(#steps)" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>入口石-1 · 2.4m</title>
+<rect x="359.57" y="657.61" width="25.93" height="38.89" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>入口石1 · 2.4m</title>
+<rect x="506.5" y="657.61" width="25.93" height="38.89" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>棕榈12 · 2.49m</title>
+<circle cx="226.62" cy="500.16" r="8.71" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>水井架 · 2.6m</title>
+<rect x="281.07" y="550.29" width="2.88" height="2.88" fill="#a88162" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>水井架 · 2.6m</title>
+<rect x="309.88" y="550.29" width="2.88" height="2.88" fill="#a88162" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>lamp · 2.72m</title>
+<circle cx="654.15" cy="354.39" r="2.3" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.72m</title>
+<circle cx="237.13" cy="381.76" r="2.3" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.72m</title>
+<circle cx="576.51" cy="511.11" r="2.3" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 2.72m</title>
+<circle cx="268.82" cy="572.62" r="2.3" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>水井横木 · 2.73m</title>
+<rect x="277.46" y="549.86" width="38.89" height="3.75" fill="#a88162" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>棕榈11 · 2.83m</title>
+<circle cx="680.8" cy="504.92" r="9.87" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>彩陶小篷 · 3.05m</title>
+<rect x="606.97" y="425.83" width="33.85" height="21.1" fill="#659e9a" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>枣摊 · 3.15m</title>
+<rect x="593.29" y="458.82" width="46.82" height="34.57" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>晒场 · 3.15m</title>
+<rect x="165.11" y="430.01" width="40.33" height="34.57" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>饼摊 · 3.35m</title>
+<rect x="140.26" y="358.42" width="45.37" height="36.01" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>星台 · 3.4m</title>
+<rect x="244.33" y="91.5" width="403.33" height="158.45" fill="#e9d7be" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>观景露台 · 3.4m</title>
+<rect x="322.12" y="249.95" width="247.76" height="43.21" fill="#e9d7be" stroke="#9d927c" stroke-width="1"/>
+</g>
+<g><title>布棚 · 3.4m</title>
+<rect x="692.32" y="436.49" width="38.89" height="44.65" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>台脚-1 · 3.58m</title>
+<rect x="307.79" y="249.95" width="14.55" height="59.06" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>台脚1 · 3.58m</title>
+<rect x="569.66" y="249.95" width="14.55" height="59.06" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>毯市 · 3.79m</title>
+<rect x="638.3" y="545.11" width="128.2" height="51.28" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M638.3 561.75v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>陶炉 · 3.8m</title>
+<rect x="181.67" y="329.18" width="36.01" height="37.45" fill="#d4ab88" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>棕榈05 · 3.8m</title>
+<circle cx="371.67" cy="505.78" r="21.62" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>风蚀柱1 · 3.85m</title>
+<rect x="492.24" y="612.95" width="38.6" height="50.42" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>棕榈06 · 3.93m</title>
+<circle cx="597.97" cy="391.84" r="13.76" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>汲水房 · 4.25m</title>
+<rect x="84.44" y="406.96" width="69.14" height="66.26" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M153.58 431.1v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>棕榈04 · 4.3m</title>
+<circle cx="352.95" cy="318.81" r="24.47" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>棕榈01 · 4.52m</title>
+<circle cx="289.28" cy="393.28" r="15.77" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>陶窑 · 4.65m</title>
+<rect x="82.28" y="275.88" width="96.51" height="95.07" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M178.79 314.42v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>风蚀柱-1 · 4.72m</title>
+<rect x="361.16" y="612.95" width="38.6" height="50.42" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>棕榈08 · 5.12m</title>
+<circle cx="664.52" cy="269.4" r="20.02" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>香料商行 · 5.6m</title>
+<rect x="711.77" y="283.8" width="90.75" height="79.23" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M711.77 314.42v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>棕榈00 · 5.6m</title>
+<circle cx="329.03" cy="476.83" r="31.86" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>驿舍 · 5.65m</title>
+<rect x="126.93" y="512.12" width="105.15" height="77.79" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M232.09 542.01v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>棕榈02 · 5.85m</title>
+<circle cx="540.35" cy="491.66" r="33.29" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 6.12m</title>
+<circle cx="352.37" cy="277.32" r="2.3" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>lamp · 6.12m</title>
+<circle cx="539.63" cy="277.32" r="2.3" fill="#bc781c" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>崖角-1 · 6.3m</title>
+<rect x="70.76" y="105.9" width="59.06" height="37.45" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>崖角1 · 6.3m</title>
+<rect x="762.18" y="105.9" width="59.06" height="37.45" fill="#ca947c" stroke="#786348" stroke-width="1.5"/>
+</g>
+<g><title>染坊 · 6.5m</title>
+<rect x="741.3" y="396.16" width="69.14" height="90.75" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M741.3 432.54v18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>棕榈07 · 6.6m</title>
+<circle cx="234.54" cy="275.3" r="37.55" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>棕榈03 · 6.65m</title>
+<circle cx="563.83" cy="342.14" r="37.84" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>棕榈14 · 6.7m</title>
+<circle cx="798.92" cy="517.59" r="38.12" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>棕榈13 · 6.9m</title>
+<circle cx="98.85" cy="509.24" r="39.26" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>蓝釉铺 · 7.6m</title>
+<rect x="116.13" y="162.08" width="89.31" height="83.55" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M151.79 245.63h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>风井宅 · 8.6m</title>
+<rect x="687.28" y="164.96" width="106.6" height="92.19" fill="#eee1cc" stroke="#786348" stroke-width="1.5"/>
+<path d="M731.58 257.15h18" stroke="#305865" stroke-width="5"/>
+</g>
+<g><title>棕榈10 · 8.65m</title>
+<circle cx="322.84" cy="133.99" r="29.87" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>棕榈09 · 9.8m</title>
+<circle cx="562.68" cy="159.2" r="36.42" fill="#4e8872" fill-opacity=".78" stroke="#3b634e"/>
+</g>
+<g><title>天球馆 · 15.95m</title>
+<rect x="382.62" y="104.46" width="126.76" height="110.92" fill="#f7ead6" stroke="#786348" stroke-width="1.5"/>
+<circle cx="446" cy="159.92" r="44.37" fill="#91bfc3"/>
+<path d="M437 215.38h18" stroke="#305865" stroke-width="5"/>
+</g>
+<polyline points="446,646.08 446,541.65 505.06,524.36 561.24,530.85 613.82,516.44 628.94,504.63 665.38,496.99 670.71,446.58 670.71,394 655.59,382.19 615.98,370.23 615.98,357.99 615.98,249.95 615.98,227.63 554.04,224.02 516.58,249.95 447.44,254.99 369.65,243.47 335.8,221.14 276.02,225.46 276.02,249.95 276.02,379.6 240.01,402.64 251.54,477.55 275.3,511.4 309.15,523.93 353.81,534.16 409.99,530.27 446,541.65 446,646.08" fill="none" stroke="#fff8dc" stroke-width="8" stroke-linejoin="round"/>
+      <polyline points="446,646.08 446,541.65 505.06,524.36 561.24,530.85 613.82,516.44 628.94,504.63 665.38,496.99 670.71,446.58 670.71,394 655.59,382.19 615.98,370.23 615.98,357.99 615.98,249.95 615.98,227.63 554.04,224.02 516.58,249.95 447.44,254.99 369.65,243.47 335.8,221.14 276.02,225.46 276.02,249.95 276.02,379.6 240.01,402.64 251.54,477.55 275.3,511.4 309.15,523.93 353.81,534.16 409.99,530.27 446,541.65 446,646.08" fill="none" stroke="#b3462c" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="9 4"/>
+      <text x="852" y="733" fill="#9d3a26" font-size="14" text-anchor="end">ROUTE 1 · X / Z</text>
+<path d="M39 725v8h144.05v-8" stroke="#1a4047" stroke-width="2" fill="none"/><text x="193.05" y="734" font-size="14" fill="#1a4047">10 m</text>
+<circle cx="446" cy="646.08" r="14" fill="#a9341d" stroke="#fff8dc" stroke-width="2"/>
+      <text x="446" y="651.08" fill="white" text-anchor="middle" font-size="14" font-weight="700">1</text>
+      <text x="920" y="88" fill="#efaa6a" font-weight="600" font-size="15">01</text>
+      <text x="957" y="88" fill="#ffcf93" font-size="17"><title>双岩驼道</title>双岩驼道</text>
+      <text x="1196" y="88" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="447.44" cy="535.89" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="447.44" y="540.89" fill="white" text-anchor="middle" font-size="14" font-weight="700">2</text>
+      <text x="920" y="129" fill="#efaa6a" font-weight="600" font-size="15">02</text>
+      <text x="957" y="129" fill="#eaf0db" font-size="17"><title>南岸岔口</title>南岸岔口</text>
+      <text x="1196" y="129" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="618.86" cy="526.52" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="618.86" y="531.52" fill="white" text-anchor="middle" font-size="14" font-weight="700">3</text>
+      <text x="920" y="170" fill="#efaa6a" font-weight="600" font-size="15">03</text>
+      <text x="957" y="170" fill="#eaf0db" font-size="17"><title>织毯市</title>织毯市</text>
+      <text x="1196" y="170" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="672.88" cy="422.81" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="672.88" y="427.81" fill="white" text-anchor="middle" font-size="14" font-weight="700">4</text>
+      <text x="920" y="211" fill="#efaa6a" font-weight="600" font-size="15">04</text>
+      <text x="957" y="211" fill="#eaf0db" font-size="17"><title>香料街</title>香料街</text>
+      <text x="1196" y="211" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="614.82" cy="314.77" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="614.82" y="319.77" fill="white" text-anchor="middle" font-size="14" font-weight="700">5</text>
+      <text x="920" y="252" fill="#efaa6a" font-weight="600" font-size="15">05</text>
+      <text x="957" y="252" fill="#eaf0db" font-size="17"><title>蓝阶</title>蓝阶</text>
+      <text x="1196" y="252" text-anchor="end" font-size="16" fill="#cde0d9">1.36</text>
+<circle cx="447.44" cy="254.99" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="447.44" y="259.99" fill="white" text-anchor="middle" font-size="14" font-weight="700">6</text>
+      <text x="920" y="293" fill="#efaa6a" font-weight="600" font-size="15">06</text>
+      <text x="957" y="293" fill="#eaf0db" font-size="17"><title>星仪门</title>星仪门</text>
+      <text x="1196" y="293" text-anchor="end" font-size="16" fill="#cde0d9">3.4</text>
+<circle cx="359.57" cy="221.14" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="359.57" y="226.14" fill="white" text-anchor="middle" font-size="14" font-weight="700">7</text>
+      <text x="920" y="334" fill="#efaa6a" font-weight="600" font-size="15">07</text>
+      <text x="957" y="334" fill="#eaf0db" font-size="17"><title>日落台</title>日落台</text>
+      <text x="1196" y="334" text-anchor="end" font-size="16" fill="#cde0d9">3.4</text>
+<circle cx="277.46" cy="314.77" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="277.46" y="319.77" fill="white" text-anchor="middle" font-size="14" font-weight="700">8</text>
+      <text x="920" y="375" fill="#efaa6a" font-weight="600" font-size="15">08</text>
+      <text x="957" y="375" fill="#eaf0db" font-size="17"><title>西坡</title>西坡</text>
+      <text x="1196" y="375" text-anchor="end" font-size="16" fill="#cde0d9">1.7</text>
+<circle cx="236.84" cy="402.64" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="236.84" y="407.64" fill="white" text-anchor="middle" font-size="14" font-weight="700">9</text>
+      <text x="920" y="416" fill="#efaa6a" font-weight="600" font-size="15">09</text>
+      <text x="957" y="416" fill="#eaf0db" font-size="17"><title>陶窑里</title>陶窑里</text>
+      <text x="1196" y="416" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="309.15" cy="523.93" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="309.15" y="528.93" fill="white" text-anchor="middle" font-size="14" font-weight="700">10</text>
+      <text x="920" y="457" fill="#efaa6a" font-weight="600" font-size="15">10</text>
+      <text x="957" y="457" fill="#eaf0db" font-size="17"><title>井旁</title>井旁</text>
+      <text x="1196" y="457" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<circle cx="428.71" cy="507.22" r="14" fill="#1a4047" stroke="#fff8dc" stroke-width="2"/>
+      <text x="428.71" y="512.22" fill="white" text-anchor="middle" font-size="14" font-weight="700">11</text>
+      <text x="920" y="498" fill="#efaa6a" font-weight="600" font-size="15">11</text>
+      <text x="957" y="498" fill="#eaf0db" font-size="17"><title>倒影湾</title>倒影湾</text>
+      <text x="1196" y="498" text-anchor="end" font-size="16" fill="#cde0d9">0</text>
+<text x="920" y="734" fill="#90b8b4" font-size="14">HD-2D  /  WORLD BUILDER</text></g></svg>
